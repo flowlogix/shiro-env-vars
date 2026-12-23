@@ -15,7 +15,7 @@
     </parent>
 
     <properties>
-        <flowlogix.version>11.9</flowlogix.version>
+        <flowlogix.version>11.9.1</flowlogix.version>
         <flowlogix.bom.version>157</flowlogix.bom.version>
         <flowlogix.depchain.version>136</flowlogix.depchain.version>
         <checkstyle.suppressionsLocation>${maven.multiModuleProjectDirectory}/src/checkstyle/suppressions.xml</checkstyle.suppressionsLocation>
