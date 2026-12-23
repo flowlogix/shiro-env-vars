@@ -17,7 +17,7 @@
     <properties>
         <flowlogix.version>11.9</flowlogix.version>
         <flowlogix.bom.version>157</flowlogix.bom.version>
-        <flowlogix.depchain.version>136</flowlogix.depchain.version>
+        <flowlogix.depchain.version>137</flowlogix.depchain.version>
         <checkstyle.suppressionsLocation>${maven.multiModuleProjectDirectory}/src/checkstyle/suppressions.xml</checkstyle.suppressionsLocation>
         <test.redirect.to.file>false</test.redirect.to.file>
         <test.run.order>reversealphabetical</test.run.order>
